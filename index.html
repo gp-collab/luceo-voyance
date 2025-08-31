@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luceo Voyance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="background-music" src="flute-anthem-302219.mp3" loop></audio>
+<canvas id="starfield"></canvas>
+
+<div id="home" class="section" style="display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;">
+  <h1 class="title">Bienvenue sur Luceo Voyance</h1>
+  <button id="enter-btn" class="btn">Entrer</button>
+</div>
+
+<div id="main" class="section" style="display:none;flex-direction:column;align-items:center;flex:1;">
+  <h1 class="title">Choisissez votre section</h1>
+  <div class="cards-wrapper">
+    <div class="card" data-section="tirage">🌟 Tirage du jour</div>
+    <div class="card" data-section="voyance">🔮 Voyance personnalisée</div>
+    <div class="card" data-section="conseils">🌙 Conseils spirituels</div>
+    <div class="card" data-section="horoscope">♈ Horoscope</div>
+    <div class="card" data-section="quiz">📝 Quiz mystique</div>
+  </div>
+</div>
+
+<!-- Sections cachées -->
+<div id="tirage" class="section" style="display:none;flex-direction:column;align-items:center;flex:1;">
+  <h1 class="title">Tirage du jour</h1>
+  <div id="prediction-card" class="card"><p>Cliquez pour choisir un domaine.</p></div>
+  <div id="domain-buttons" class="quiz-buttons" style="display:none;">
+    <button class="btn domain-btn" data-domain="amour">💖 Amour</button>
+    <button class="btn domain-btn" data-domain="argent">💰 Argent</button>
+    <button class="btn domain-btn" data-domain="vie">🌞 Vie quotidienne</button>
+    <button class="btn domain-btn" data-domain="travail">💼 Travail</button>
+  </div>
+  <button class="btn back-btn">🔙 Retour</button>
+</div>
+
+<div id="voyance" class="section" style="display:none;flex-direction:column;align-items:center;flex:1;">
+  <h1 class="title">🔮 Voyance personnalisée</h1>
+  <textarea id="question-input" placeholder="Posez votre question ici"></textarea>
+  <div class="quiz-buttons">
+    <button id="free-predict" class="btn">Prédiction gratuite</button>
+    <button id="pay-predict" class="btn">Prédiction complète</button>
+  </div>
+  <div id="predict-result"></div>
+  <button class="btn back-btn">🔙 Retour</button>
+</div>
+
+<div id="conseils" class="section" style="display:none;flex-direction:column;align-items:center;flex:1;">
+  <h1 class="title">🌙 Conseils spirituels</h1>
+  <div class="card"><p>Écoutez votre intuition et laissez les étoiles vous guider.</p></div>
+  <button class="btn back-btn">🔙 Retour</button>
+</div>
+
+<div id="horoscope" class="section" style="display:none;flex-direction:column;align-items:center;flex:1;">
+  <h1 class="title">♈ Horoscope</h1>
+  <div class="cards-wrapper">
+    <div class="card" data-sign="belier">Bélier</div>
+    <div class="card" data-sign="taureau">Taureau</div>
+    <div class="card" data-sign="gemeaux">Gémeaux</div>
+    <div class="card" data-sign="cancer">Cancer</div>
+    <div class="card" data-sign="lion">Lion</div>
+    <div class="card" data-sign="vierge">Vierge</div>
+    <div class="card" data-sign="balance">Balance</div>
+    <div class="card" data-sign="scorpion">Scorpion</div>
+    <div class="card" data-sign="sagittaire">Sagittaire</div>
+    <div class="card" data-sign="capricorne">Capricorne</div>
+    <div class="card" data-sign="verseau">Verseau</div>
+    <div class="card" data-sign="poissons">Poissons</div>
+  </div>
+  <button class="btn back-btn">🔙 Retour</button>
+</div>
+
+<div id="quiz" class="section" style="display:none;flex-direction:column;align-items:center;flex:1;">
+  <h1 class="title">📝 Quiz mystique</h1>
+  <p>Quel est votre élément préféré ?</p>
+  <div class="quiz-buttons">
+    <button class="btn quiz-btn" data-answer="Feu">🔥 Feu</button>
+    <button class="btn quiz-btn" data-answer="Eau">💧 Eau</button>
+    <button class="btn quiz-btn" data-answer="Air">🌬️ Air</button>
+    <button class="btn quiz-btn" data-answer="Terre">🌱 Terre</button>
+  </div>
+  <button class="btn back-btn">🔙 Retour</button>
+</div>
+
+<footer class="footer">
+  <p>© 2025 Luceo Voyance | Tous droits réservés | Contact : <span class="highlight">contact@luceo-voyance.fr</span></p>
+</footer>
+
+<script src="script-spa.js"></script>
+</body>
+</html>

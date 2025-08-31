@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tirage du jour - Luceo Voyance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="starfield"></canvas>
+  <audio id="background-music" src="flute-anthem-302219.mp3" loop></audio>
+  <audio id="prediction-sound" src="chime.mp3"></audio>
+
+  <div class="container">
+    <h1 class="title">🌟 Tirage du jour</h1>
+    <p class="intro">Cliquez sur l'encart pour découvrir votre prédiction.</p>
+
+    <div id="prediction-card" class="card">
+      <h2>Votre prédiction</h2>
+      <p>Cliquez ici pour choisir un domaine et découvrir ce que les étoiles vous réservent.</p>
+    </div>
+
+    <div id="domain-buttons" style="display:none; text-align:center;">
+      <button class="btn domain-btn" data-domain="amour">💖 Amour</button>
+      <button class="btn domain-btn" data-domain="argent">💰 Argent</button>
+      <button class="btn domain-btn" data-domain="vie">🌞 Vie quotidienne</button>
+      <button class="btn domain-btn" data-domain="travail">💼 Travail</button>
+    </div>
+
+    <a href="index.html" class="card">🔙 Retour à l’accueil</a>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 Luceo Voyance | Tous droits réservés | Contact : <span class="highlight">contact@luceo-voyance.fr</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="tirage.js"></script>
+</body>
+</html>
